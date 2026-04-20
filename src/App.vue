@@ -1,0 +1,13 @@
+<template>
+  <div class="min-h-screen bg-gray-50">
+    <router-view />
+  </div>
+</template>
+
+<script setup lang="ts">
+// App组件
+</script>
+
+<style scoped>
+/* App样式 */
+</style>
